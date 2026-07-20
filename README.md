@@ -8,10 +8,12 @@ My public work focuses on a practical question: how can messy operational or ana
 
 ## Start Here
 
-- [Systems Portfolio](https://grant-mccurdy.github.io/) - the curated portal for project briefs, live demos, case studies, and evidence.
-- [Hotel Comp Decision Framework](https://grant-mccurdy.github.io/projects/hotel-comp-policy-model/) - a hospitality decision brief with policy comparison, uncertainty, and controlled shadow-validation design.
-- [Assessment Analytics Dashboard](https://grant-mccurdy.github.io/dashboard/assessment.html) - an interactive product generated from the same public-safe SQL extracts used by the Assessment Intelligence reporting workflow.
-- [Portfolio Data Lab](https://grant-mccurdy.github.io/data-lab.html) - structured analytic chat over a validated synthetic education warehouse.
+- [Systems Portfolio](https://grant-mccurdy.github.io/) - the curated portal for project briefs, live demos, and technical evidence.
+- [Live Demos](https://grant-mccurdy.github.io/demos/) - task-based access to four working public review paths.
+- [Hotel Comp Policy Model](https://grant-mccurdy.github.io/projects/hotel-comp-policy-model.html) - explainable hospitality decision support with a live Decision Desk, policy comparison, uncertainty, and a controlled validation design.
+- [Assessment Analytics](https://grant-mccurdy.github.io/dashboard/assessment.html) - an interactive product generated from the same public-safe SQL extracts used by the Assessment Intelligence reporting workflow.
+- [Education Data Lab](https://grant-mccurdy.github.io/data-lab.html) - structured analytic chat over a validated synthetic education warehouse.
+- [Content Intelligence RAG](https://grant-mccurdy.github.io/demos/content-rag.html) - cited retrieval over a reviewed public-safe content index.
 
 ## Flagship Systems
 
